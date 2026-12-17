@@ -1,0 +1,16 @@
+ setseed 
+---------
+ 
+(1 row)
+
+UPDATE 200000
+VACUUM
+   status   | count  
+------------+--------
+ delivered  | 170033
+ cancelled  |  10098
+ shipped    |  10036
+ processing |   5911
+ pending    |   3922
+(5 rows)
+

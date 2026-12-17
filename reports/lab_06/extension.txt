@@ -1,0 +1,11 @@
+        server_started         |    preload_now     
+-------------------------------+--------------------
+ 2026-12-17 07:38:43.912995+00 | pg_stat_statements
+(1 row)
+
+CREATE EXTENSION
+ count 
+-------
+   724
+(1 row)
+

@@ -1,0 +1,6 @@
+erDiagram
+    CUSTOMERS ||--o{ ORDERS : places
+    ORDERS ||--o{ ORDER_ITEMS : contains
+    PRODUCTS ||--o{ ORDER_ITEMS : references
+    CATEGORIES |o--o{ PRODUCTS : classifies
+    PROMO_CODES |o--o{ ORDERS : discounts

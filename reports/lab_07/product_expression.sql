@@ -1,0 +1,1 @@
+CREATE INDEX idx_products_name_lower ON products(LOWER(name)); SET enable_seqscan=off; EXPLAIN (ANALYZE, BUFFERS) SELECT * FROM products WHERE LOWER(name)='товар 42'; RESET enable_seqscan;

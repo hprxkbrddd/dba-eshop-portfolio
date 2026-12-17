@@ -1,0 +1,1 @@
+2026-12-17 07:46:09 UTC [586] postgres@eshop LOG:  duration: 702.234 ms  statement: SELECT pg_sleep(0.7),count(*) FROM orders;

@@ -1,0 +1,7 @@
+                        query_preview                         | calls | total_ms | mean_ms | stddev_ms | blks_hit | blks_read | pages_per_call 
+--------------------------------------------------------------+-------+----------+---------+-----------+----------+-----------+----------------
+ SELECT c.name, COUNT(o.id) AS order_count, SUM(o.total_amoun |     3 |   423.18 |  141.06 |     16.68 |     6024 |         0 |        2008.00
+ SELECT p.name, SUM(oi.quantity) AS total_sold FROM products  |     3 |   178.13 |   59.38 |      0.62 |    15138 |         0 |        5046.00
+ SELECT * FROM orders WHERE status = $1 ORDER BY created_at   |     3 |   114.20 |   38.07 |      0.48 |     5373 |         0 |        1791.00
+(3 rows)
+

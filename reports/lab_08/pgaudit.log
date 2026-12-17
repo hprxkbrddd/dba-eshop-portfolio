@@ -1,0 +1,16 @@
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,1,1,WRITE,INSERT,TABLE,public.customers,"INSERT INTO customers(name,email,region) VALUES ('Аудит-тест','audit@test.com','MSK')",<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,2,1,WRITE,UPDATE,TABLE,public.customers,UPDATE customers SET phone='+7-999-999-99-99' WHERE email='audit@test.com',<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,3,1,WRITE,DELETE,TABLE,public.customers,DELETE FROM customers WHERE email='audit@test.com',<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,4,1,DDL,CREATE SEQUENCE,SEQUENCE,public.audit_test_table_id_seq,"CREATE TABLE audit_test_table(id serial PRIMARY KEY,val text)",<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,4,1,DDL,CREATE TABLE,TABLE,public.audit_test_table,"CREATE TABLE audit_test_table(id serial PRIMARY KEY,val text)",<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,4,1,DDL,CREATE INDEX,INDEX,public.audit_test_table_pkey,"CREATE TABLE audit_test_table(id serial PRIMARY KEY,val text)",<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,4,1,DDL,ALTER SEQUENCE,SEQUENCE,public.audit_test_table_id_seq,"CREATE TABLE audit_test_table(id serial PRIMARY KEY,val text)",<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,5,1,DDL,DROP TABLE,TABLE,public.audit_test_table,DROP TABLE audit_test_table,<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,5,1,DDL,DROP TABLE,SEQUENCE,public.audit_test_table_id_seq,DROP TABLE audit_test_table,<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,5,1,DDL,DROP TABLE,DEFAULT VALUE,for public.audit_test_table.id,DROP TABLE audit_test_table,<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,5,1,DDL,DROP TABLE,TABLE CONSTRAINT,audit_test_table_id_not_null on public.audit_test_table,DROP TABLE audit_test_table,<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,5,1,DDL,DROP TABLE,TABLE CONSTRAINT,audit_test_table_pkey on public.audit_test_table,DROP TABLE audit_test_table,<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,5,1,DDL,DROP TABLE,INDEX,public.audit_test_table_pkey,DROP TABLE audit_test_table,<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,6,1,ROLE,CREATE ROLE,,,CREATE ROLE eshop_auditor,<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: SESSION,7,1,ROLE,GRANT,TABLE,,"GRANT SELECT ON customers,orders TO eshop_auditor",<not logged>
+2026-12-17 07:54:00 UTC [59] postgres@eshop LOG:  AUDIT: OBJECT,8,1,READ,SELECT,TABLE,public.customers,SELECT count(*) FROM customers,<not logged>

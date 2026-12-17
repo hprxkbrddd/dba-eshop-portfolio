@@ -1,0 +1,23 @@
+Flyway Community Edition 13.15.0 by Redgate
+
+See release notes here: https://help.red-gate.com/help/flyway-cli13/help_15.aspx?topic=release-notes-and-older-versions/release-notes-for-flyway-engine
+Environment: default
+Database: jdbc:postgresql:******** (PostgreSQL 18.7)
+
+You are not signed in to Flyway, to sign in please run auth
+Schema version: 008
+
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+| Category   | Version | Description                 | Type     | Installed On        | State      | Undoable |
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+|            | 1       | initial_eshop_schema        | BASELINE | 2026-12-17 07:55:49 | Baseline   | No       |
+| Versioned  | 002     | add product categories      | SQL      | 2026-12-17 07:56:27 | Success    | No       |
+| Versioned  | 003     | create promo codes          | SQL      | 2026-12-17 07:56:32 | Success    | No       |
+| Repeatable |         | orders summary view         | SQL      | 2026-12-17 07:56:34 | Superseded |          |
+| Versioned  | 004     | add customer loyalty points | SQL      | 2026-12-17 07:56:43 | Success    | No       |
+| Versioned  | 006     | safe manager id             | SQL      | 2026-12-17 07:56:54 | Success    | No       |
+| Versioned  | 007     | confirmed at                | SQL      | 2026-12-17 07:56:57 | Success    | No       |
+| Versioned  | 008     | customer full name          | SQL      | 2026-12-17 07:57:01 | Success    | No       |
+| Repeatable |         | orders summary view         | SQL      | 2026-12-17 07:57:01 | Success    |          |
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+

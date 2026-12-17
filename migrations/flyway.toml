@@ -1,0 +1,9 @@
+[environments.default]
+url = "jdbc:postgresql://localhost:55432/eshop"
+user = "postgres"
+
+[flyway]
+locations = ["filesystem:./migrations"]
+cleanDisabled = true
+validateOnMigrate = true
+outOfOrder = false

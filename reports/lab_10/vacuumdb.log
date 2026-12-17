@@ -1,0 +1,841 @@
+vacuumdb: vacuuming database "eshop"
+INFO:  vacuuming "public.orders"
+INFO:  "public.orders": found 2791 removable, 200000 nonremovable row versions in 6119 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.05 s, system: 0.03 s, elapsed: 0.08 s.
+INFO:  analyzing "public.orders"
+INFO:  "orders": scanned 2248 of 2248 pages, containing 200000 live rows and 0 dead rows; 30000 rows in sample, 200000 estimated total rows
+INFO:  finished analyzing table "eshop.public.orders"
+avg read rate: 0.504 MB/s, avg write rate: 0.420 MB/s
+buffer usage: 2552 hits, 6 reads, 5 dirtied
+WAL usage: 12 records, 4 full page images, 25129 bytes, 0 buffers full
+system usage: CPU: user: 0.09 s, system: 0.00 s, elapsed: 0.09 s
+INFO:  vacuuming "public.order_items"
+INFO:  "public.order_items": found 0 removable, 600000 nonremovable row versions in 5000 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.13 s, system: 0.04 s, elapsed: 0.21 s.
+INFO:  analyzing "public.order_items"
+INFO:  "order_items": scanned 5000 of 5000 pages, containing 600000 live rows and 0 dead rows; 30000 rows in sample, 600000 estimated total rows
+INFO:  finished analyzing table "eshop.public.order_items"
+avg read rate: 558.972 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 637 hits, 4436 reads, 0 dirtied
+WAL usage: 13 records, 0 full page images, 5221 bytes, 0 buffers full
+system usage: CPU: user: 0.05 s, system: 0.00 s, elapsed: 0.06 s
+INFO:  vacuuming "public.customers"
+INFO:  "public.customers": found 0 removable, 20000 nonremovable row versions in 1394 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s.
+INFO:  analyzing "public.customers"
+INFO:  "customers": scanned 488 of 488 pages, containing 20000 live rows and 0 dead rows; 20000 rows in sample, 20000 estimated total rows
+INFO:  finished analyzing table "eshop.public.customers"
+avg read rate: 0.046 MB/s, avg write rate: 0.092 MB/s
+buffer usage: 666 hits, 1 reads, 2 dirtied
+WAL usage: 31 records, 1 full page images, 17595 bytes, 0 buffers full
+system usage: CPU: user: 0.16 s, system: 0.00 s, elapsed: 0.16 s
+INFO:  vacuuming "pg_catalog.pg_proc"
+INFO:  "pg_catalog.pg_proc": found 1 removable, 3456 nonremovable row versions in 103 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_proc"
+INFO:  "pg_proc": scanned 101 of 101 pages, containing 3456 live rows and 0 dead rows; 3456 rows in sample, 3456 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_proc"
+avg read rate: 2.298 MB/s, avg write rate: 6.434 MB/s
+buffer usage: 1257 hits, 5 reads, 14 dirtied
+WAL usage: 105 records, 11 full page images, 101072 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "pg_catalog.pg_attribute"
+INFO:  "pg_catalog.pg_attribute": found 62 removable, 3531 nonremovable row versions in 79 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_attribute"
+INFO:  "pg_attribute": scanned 71 of 71 pages, containing 3500 live rows and 31 dead rows; 3500 rows in sample, 3500 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_attribute"
+avg read rate: 2.841 MB/s, avg write rate: 2.841 MB/s
+buffer usage: 354 hits, 4 reads, 4 dirtied
+WAL usage: 58 records, 2 full page images, 26007 bytes, 0 buffers full
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "pg_catalog.pg_description"
+INFO:  "pg_catalog.pg_description": found 0 removable, 5377 nonremovable row versions in 46 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_description"
+INFO:  "pg_description": scanned 46 of 46 pages, containing 5377 live rows and 0 dead rows; 5377 rows in sample, 5377 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_description"
+avg read rate: 0.000 MB/s, avg write rate: 4.688 MB/s
+buffer usage: 124 hits, 0 reads, 3 dirtied
+WAL usage: 14 records, 2 full page images, 18658 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_statistic"
+INFO:  "pg_catalog.pg_statistic": found 56 removable, 493 nonremovable row versions in 37 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  vacuuming "pg_catalog.pg_collation"
+INFO:  "pg_catalog.pg_collation": found 0 removable, 880 nonremovable row versions in 16 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_collation"
+INFO:  "pg_collation": scanned 16 of 16 pages, containing 880 live rows and 0 dead rows; 880 rows in sample, 880 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_collation"
+avg read rate: 0.000 MB/s, avg write rate: 19.531 MB/s
+buffer usage: 175 hits, 0 reads, 5 dirtied
+WAL usage: 30 records, 1 full page images, 13818 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_depend"
+INFO:  "pg_catalog.pg_depend": found 5 removable, 2063 nonremovable row versions in 16 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_depend"
+INFO:  "pg_depend": scanned 16 of 16 pages, containing 2061 live rows and 2 dead rows; 2061 rows in sample, 2061 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_depend"
+avg read rate: 2.604 MB/s, avg write rate: 10.417 MB/s
+buffer usage: 152 hits, 1 reads, 4 dirtied
+WAL usage: 25 records, 0 full page images, 6775 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_type"
+INFO:  "pg_catalog.pg_type": found 20 removable, 647 nonremovable row versions in 16 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_type"
+INFO:  "pg_type": scanned 16 of 16 pages, containing 645 live rows and 2 dead rows; 645 rows in sample, 645 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_type"
+avg read rate: 2.604 MB/s, avg write rate: 20.833 MB/s
+buffer usage: 444 hits, 1 reads, 8 dirtied
+WAL usage: 97 records, 0 full page images, 16745 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_operator"
+INFO:  "pg_catalog.pg_operator": found 0 removable, 799 nonremovable row versions in 14 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_operator"
+INFO:  "pg_operator": scanned 14 of 14 pages, containing 799 live rows and 0 dead rows; 799 rows in sample, 799 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_operator"
+avg read rate: 7.812 MB/s, avg write rate: 7.812 MB/s
+buffer usage: 222 hits, 3 reads, 3 dirtied
+WAL usage: 42 records, 0 full page images, 8713 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_class"
+INFO:  "pg_catalog.pg_class": found 24 removable, 473 nonremovable row versions in 14 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_class"
+INFO:  "pg_class": scanned 13 of 13 pages, containing 472 live rows and 2 dead rows; 472 rows in sample, 472 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_class"
+avg read rate: 0.000 MB/s, avg write rate: 15.625 MB/s
+buffer usage: 519 hits, 0 reads, 6 dirtied
+WAL usage: 98 records, 0 full page images, 20597 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_rewrite"
+INFO:  "pg_catalog.pg_rewrite": found 5 removable, 150 nonremovable row versions in 15 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_rewrite"
+INFO:  "pg_rewrite": scanned 15 of 15 pages, containing 150 live rows and 0 dead rows; 150 rows in sample, 150 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_rewrite"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 119 hits, 0 reads, 0 dirtied
+WAL usage: 21 records, 0 full page images, 3044 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "public.products"
+INFO:  "public.products": found 0 removable, 1000 nonremovable row versions in 20 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "public.products"
+INFO:  "products": scanned 11 of 11 pages, containing 1000 live rows and 0 dead rows; 1000 rows in sample, 1000 estimated total rows
+INFO:  finished analyzing table "eshop.public.products"
+avg read rate: 1.302 MB/s, avg write rate: 1.302 MB/s
+buffer usage: 87 hits, 1 reads, 1 dirtied
+WAL usage: 16 records, 0 full page images, 2496 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "information_schema.sql_features"
+INFO:  "information_schema.sql_features": found 0 removable, 755 nonremovable row versions in 8 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "information_schema.sql_features"
+INFO:  "sql_features": scanned 8 of 8 pages, containing 755 live rows and 0 dead rows; 755 rows in sample, 755 estimated total rows
+INFO:  finished analyzing table "eshop.information_schema.sql_features"
+avg read rate: 31.250 MB/s, avg write rate: 7.812 MB/s
+buffer usage: 165 hits, 8 reads, 2 dirtied
+WAL usage: 27 records, 0 full page images, 9497 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_amop"
+INFO:  "pg_catalog.pg_amop": found 0 removable, 945 nonremovable row versions in 7 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_amop"
+INFO:  "pg_amop": scanned 7 of 7 pages, containing 945 live rows and 0 dead rows; 945 rows in sample, 945 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_amop"
+avg read rate: 11.719 MB/s, avg write rate: 7.812 MB/s
+buffer usage: 178 hits, 3 reads, 2 dirtied
+WAL usage: 26 records, 0 full page images, 6537 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_constraint"
+INFO:  "pg_catalog.pg_constraint": found 3 removable, 252 nonremovable row versions in 7 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_constraint"
+INFO:  "pg_constraint": scanned 7 of 7 pages, containing 252 live rows and 0 dead rows; 252 rows in sample, 252 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_constraint"
+avg read rate: 15.625 MB/s, avg write rate: 7.812 MB/s
+buffer usage: 454 hits, 4 reads, 2 dirtied
+WAL usage: 60 records, 0 full page images, 13217 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_amproc"
+INFO:  "pg_catalog.pg_amproc": found 0 removable, 714 nonremovable row versions in 5 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_amproc"
+INFO:  "pg_amproc": scanned 5 of 5 pages, containing 714 live rows and 0 dead rows; 714 rows in sample, 714 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_amproc"
+avg read rate: 23.438 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 77 hits, 3 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 644 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_ts_config_map"
+INFO:  "pg_catalog.pg_ts_config_map": found 0 removable, 570 nonremovable row versions in 4 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_ts_config_map"
+INFO:  "pg_ts_config_map": scanned 4 of 4 pages, containing 570 live rows and 0 dead rows; 570 rows in sample, 570 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_config_map"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 65 hits, 0 reads, 0 dirtied
+WAL usage: 6 records, 0 full page images, 450 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_index"
+INFO:  "pg_catalog.pg_index": found 15 removable, 194 nonremovable row versions in 6 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_index"
+INFO:  "pg_index": scanned 5 of 5 pages, containing 193 live rows and 1 dead rows; 193 rows in sample, 193 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_index"
+avg read rate: 7.812 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 277 hits, 2 reads, 0 dirtied
+WAL usage: 32 records, 0 full page images, 8023 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_opclass"
+INFO:  "pg_catalog.pg_opclass": found 0 removable, 177 nonremovable row versions in 3 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_opclass"
+INFO:  "pg_opclass": scanned 3 of 3 pages, containing 177 live rows and 0 dead rows; 177 rows in sample, 177 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_opclass"
+avg read rate: 31.250 MB/s, avg write rate: 15.625 MB/s
+buffer usage: 185 hits, 4 reads, 2 dirtied
+WAL usage: 18 records, 0 full page images, 2853 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_aggregate"
+INFO:  "pg_catalog.pg_aggregate": found 0 removable, 161 nonremovable row versions in 3 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_aggregate"
+INFO:  "pg_aggregate": scanned 3 of 3 pages, containing 161 live rows and 0 dead rows; 161 rows in sample, 161 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_aggregate"
+avg read rate: 0.000 MB/s, avg write rate: 7.812 MB/s
+buffer usage: 315 hits, 0 reads, 1 dirtied
+WAL usage: 37 records, 0 full page images, 4765 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_init_privs"
+INFO:  "pg_catalog.pg_init_privs": found 9 removable, 232 nonremovable row versions in 3 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_init_privs"
+INFO:  "pg_init_privs": scanned 3 of 3 pages, containing 232 live rows and 0 dead rows; 232 rows in sample, 232 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_init_privs"
+avg read rate: 7.812 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 129 hits, 1 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 2157 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_cast"
+INFO:  "pg_catalog.pg_cast": found 0 removable, 235 nonremovable row versions in 2 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_cast"
+INFO:  "pg_cast": scanned 2 of 2 pages, containing 235 live rows and 0 dead rows; 235 rows in sample, 235 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_cast"
+avg read rate: 0.000 MB/s, avg write rate: 7.812 MB/s
+buffer usage: 99 hits, 0 reads, 1 dirtied
+WAL usage: 17 records, 0 full page images, 3594 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_opfamily"
+INFO:  "pg_catalog.pg_opfamily": found 0 removable, 146 nonremovable row versions in 2 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_opfamily"
+INFO:  "pg_opfamily": scanned 2 of 2 pages, containing 146 live rows and 0 dead rows; 146 rows in sample, 146 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_opfamily"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 78 hits, 0 reads, 0 dirtied
+WAL usage: 8 records, 0 full page images, 558 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_conversion"
+INFO:  "pg_catalog.pg_conversion": found 0 removable, 128 nonremovable row versions in 2 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_conversion"
+INFO:  "pg_conversion": scanned 2 of 2 pages, containing 128 live rows and 0 dead rows; 128 rows in sample, 128 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_conversion"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 122 hits, 0 reads, 0 dirtied
+WAL usage: 14 records, 0 full page images, 1382 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_attrdef"
+INFO:  "pg_catalog.pg_attrdef": found 1 removable, 19 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_attrdef"
+INFO:  "pg_attrdef": scanned 1 of 1 pages, containing 19 live rows and 0 dead rows; 19 rows in sample, 19 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_attrdef"
+avg read rate: 15.625 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 116 hits, 2 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 1873 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_language"
+INFO:  "pg_catalog.pg_language": found 0 removable, 4 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_language"
+INFO:  "pg_language": scanned 1 of 1 pages, containing 4 live rows and 0 dead rows; 4 rows in sample, 4 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_language"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 99 hits, 0 reads, 0 dirtied
+WAL usage: 11 records, 0 full page images, 808 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_default_acl"
+INFO:  "pg_catalog.pg_default_acl": found 1 removable, 1 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_default_acl"
+INFO:  "pg_default_acl": scanned 1 of 1 pages, containing 1 live rows and 0 dead rows; 1 rows in sample, 1 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_default_acl"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 76 hits, 0 reads, 0 dirtied
+WAL usage: 8 records, 0 full page images, 564 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_authid"
+INFO:  "pg_catalog.pg_authid": found 0 removable, 26 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_authid"
+INFO:  "pg_authid": scanned 1 of 1 pages, containing 26 live rows and 0 dead rows; 26 rows in sample, 26 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_authid"
+avg read rate: 0.000 MB/s, avg write rate: 7.812 MB/s
+buffer usage: 173 hits, 0 reads, 1 dirtied
+WAL usage: 16 records, 0 full page images, 3298 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_policy"
+INFO:  "pg_catalog.pg_policy": found 0 removable, 4 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_policy"
+INFO:  "pg_policy": scanned 1 of 1 pages, containing 4 live rows and 0 dead rows; 4 rows in sample, 4 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_policy"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 221 hits, 0 reads, 0 dirtied
+WAL usage: 20 records, 0 full page images, 4375 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_trigger"
+INFO:  "pg_catalog.pg_trigger": found 0 removable, 20 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_trigger"
+INFO:  "pg_trigger": scanned 1 of 1 pages, containing 20 live rows and 0 dead rows; 20 rows in sample, 20 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_trigger"
+avg read rate: 7.812 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 332 hits, 1 reads, 0 dirtied
+WAL usage: 36 records, 0 full page images, 5582 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_extension"
+INFO:  "pg_catalog.pg_extension": found 9 removable, 4 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_extension"
+INFO:  "pg_extension": scanned 1 of 1 pages, containing 4 live rows and 0 dead rows; 4 rows in sample, 4 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_extension"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 207 hits, 0 reads, 0 dirtied
+WAL usage: 11 records, 0 full page images, 1742 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_ts_template"
+INFO:  "pg_catalog.pg_ts_template": found 0 removable, 5 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_ts_template"
+INFO:  "pg_ts_template": scanned 1 of 1 pages, containing 5 live rows and 0 dead rows; 5 rows in sample, 5 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_template"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 74 hits, 0 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 512 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "public.flyway_schema_history"
+INFO:  "public.flyway_schema_history": found 0 removable, 9 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "public.flyway_schema_history"
+INFO:  "flyway_schema_history": scanned 1 of 1 pages, containing 9 live rows and 0 dead rows; 9 rows in sample, 9 estimated total rows
+INFO:  finished analyzing table "eshop.public.flyway_schema_history"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 205 hits, 0 reads, 0 dirtied
+WAL usage: 21 records, 0 full page images, 3398 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_namespace"
+INFO:  "pg_catalog.pg_namespace": found 4 removable, 4 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_namespace"
+INFO:  "pg_namespace": scanned 1 of 1 pages, containing 4 live rows and 0 dead rows; 4 rows in sample, 4 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_namespace"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 68 hits, 0 reads, 0 dirtied
+WAL usage: 6 records, 0 full page images, 436 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_ts_parser"
+INFO:  "pg_catalog.pg_ts_parser": found 0 removable, 1 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_ts_parser"
+INFO:  "pg_ts_parser": scanned 1 of 1 pages, containing 1 live rows and 0 dead rows; 1 rows in sample, 1 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_parser"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 95 hits, 0 reads, 0 dirtied
+WAL usage: 10 records, 0 full page images, 728 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_database"
+INFO:  "pg_catalog.pg_database": found 6 removable, 6 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_database"
+INFO:  "pg_database": scanned 1 of 1 pages, containing 6 live rows and 0 dead rows; 6 rows in sample, 6 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_database"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 225 hits, 0 reads, 0 dirtied
+WAL usage: 20 records, 0 full page images, 1516 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_ts_dict"
+INFO:  "pg_catalog.pg_ts_dict": found 0 removable, 30 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_ts_dict"
+INFO:  "pg_ts_dict": scanned 1 of 1 pages, containing 30 live rows and 0 dead rows; 30 rows in sample, 30 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_dict"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 81 hits, 0 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 634 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_tablespace"
+INFO:  "pg_catalog.pg_tablespace": found 0 removable, 2 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_tablespace"
+INFO:  "pg_tablespace": scanned 1 of 1 pages, containing 2 live rows and 0 dead rows; 2 rows in sample, 2 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_tablespace"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 66 hits, 0 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 516 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_auth_members"
+INFO:  "pg_catalog.pg_auth_members": found 0 removable, 6 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_auth_members"
+INFO:  "pg_auth_members": scanned 1 of 1 pages, containing 6 live rows and 0 dead rows; 6 rows in sample, 6 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_auth_members"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 99 hits, 0 reads, 0 dirtied
+WAL usage: 11 records, 0 full page images, 908 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_shdepend"
+INFO:  "pg_catalog.pg_shdepend": found 2 removable, 102 nonremovable row versions in 2 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_shdepend"
+INFO:  "pg_shdepend": scanned 1 of 1 pages, containing 102 live rows and 0 dead rows; 102 rows in sample, 102 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_shdepend"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 89 hits, 0 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 1297 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_shdescription"
+INFO:  "pg_catalog.pg_shdescription": found 0 removable, 3 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_shdescription"
+INFO:  "pg_shdescription": scanned 1 of 1 pages, containing 3 live rows and 0 dead rows; 3 rows in sample, 3 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_shdescription"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 40 hits, 0 reads, 0 dirtied
+WAL usage: 3 records, 0 full page images, 228 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_ts_config"
+INFO:  "pg_catalog.pg_ts_config": found 0 removable, 30 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_ts_config"
+INFO:  "pg_ts_config": scanned 1 of 1 pages, containing 30 live rows and 0 dead rows; 30 rows in sample, 30 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_ts_config"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 74 hits, 0 reads, 0 dirtied
+WAL usage: 8 records, 0 full page images, 562 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_sequence"
+INFO:  "pg_catalog.pg_sequence": found 10 removable, 8 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_sequence"
+INFO:  "pg_sequence": scanned 1 of 1 pages, containing 8 live rows and 0 dead rows; 8 rows in sample, 8 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_sequence"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 130 hits, 0 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 1027 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_range"
+INFO:  "pg_catalog.pg_range": found 0 removable, 6 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_range"
+INFO:  "pg_range": scanned 1 of 1 pages, containing 6 live rows and 0 dead rows; 6 rows in sample, 6 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_range"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 97 hits, 0 reads, 0 dirtied
+WAL usage: 15 records, 0 full page images, 1484 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "information_schema.sql_parts"
+INFO:  "information_schema.sql_parts": found 0 removable, 11 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "information_schema.sql_parts"
+INFO:  "sql_parts": scanned 1 of 1 pages, containing 11 live rows and 0 dead rows; 11 rows in sample, 11 estimated total rows
+INFO:  finished analyzing table "eshop.information_schema.sql_parts"
+avg read rate: 7.812 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 54 hits, 1 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 520 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "information_schema.sql_sizing"
+INFO:  "information_schema.sql_sizing": found 0 removable, 23 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "information_schema.sql_sizing"
+INFO:  "sql_sizing": scanned 1 of 1 pages, containing 23 live rows and 0 dead rows; 23 rows in sample, 23 estimated total rows
+INFO:  finished analyzing table "eshop.information_schema.sql_sizing"
+avg read rate: 7.812 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 56 hits, 1 reads, 0 dirtied
+WAL usage: 5 records, 0 full page images, 374 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "information_schema.sql_implementation_info"
+INFO:  "information_schema.sql_implementation_info": found 0 removable, 12 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "information_schema.sql_implementation_info"
+INFO:  "sql_implementation_info": scanned 1 of 1 pages, containing 12 live rows and 0 dead rows; 12 rows in sample, 12 estimated total rows
+INFO:  finished analyzing table "eshop.information_schema.sql_implementation_info"
+avg read rate: 7.812 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 28 hits, 1 reads, 0 dirtied
+WAL usage: 7 records, 0 full page images, 556 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_am"
+INFO:  "pg_catalog.pg_am": found 0 removable, 7 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_am"
+INFO:  "pg_am": scanned 1 of 1 pages, containing 7 live rows and 0 dead rows; 7 rows in sample, 7 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_am"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 59 hits, 0 reads, 0 dirtied
+WAL usage: 9 records, 0 full page images, 668 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_transform"
+INFO:  "pg_catalog.pg_transform": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_transform"
+INFO:  "pg_transform": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_transform"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 58 hits, 0 reads, 0 dirtied
+WAL usage: 3 records, 0 full page images, 574 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "public.price_history"
+INFO:  "public.price_history": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "public.price_history"
+INFO:  "price_history": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.public.price_history"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 71 hits, 0 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "public.categories"
+INFO:  "public.categories": found 0 removable, 3 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "public.categories"
+INFO:  "categories": scanned 1 of 1 pages, containing 3 live rows and 0 dead rows; 3 rows in sample, 3 estimated total rows
+INFO:  finished analyzing table "eshop.public.categories"
+avg read rate: 0.000 MB/s, avg write rate: 7.812 MB/s
+buffer usage: 45 hits, 0 reads, 1 dirtied
+WAL usage: 4 records, 0 full page images, 578 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_foreign_table"
+INFO:  "pg_catalog.pg_foreign_table": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_foreign_table"
+INFO:  "pg_foreign_table": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_foreign_table"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 32 hits, 0 reads, 0 dirtied
+WAL usage: 2 records, 0 full page images, 314 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_statistic_ext_data"
+INFO:  "pg_catalog.pg_statistic_ext_data": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_statistic_ext_data"
+INFO:  "pg_statistic_ext_data": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_statistic_ext_data"
+avg read rate: 7.812 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 599 hits, 1 reads, 0 dirtied
+WAL usage: 2 records, 0 full page images, 314 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "public.promo_codes"
+INFO:  "public.promo_codes": found 0 removable, 2 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "public.promo_codes"
+INFO:  "promo_codes": scanned 1 of 1 pages, containing 2 live rows and 0 dead rows; 2 rows in sample, 2 estimated total rows
+INFO:  finished analyzing table "eshop.public.promo_codes"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 105 hits, 0 reads, 0 dirtied
+WAL usage: 10 records, 0 full page images, 1311 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_user_mapping"
+INFO:  "pg_catalog.pg_user_mapping": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_user_mapping"
+INFO:  "pg_user_mapping": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_user_mapping"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 54 hits, 0 reads, 0 dirtied
+WAL usage: 3 records, 0 full page images, 574 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_subscription"
+INFO:  "pg_catalog.pg_subscription": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_subscription"
+INFO:  "pg_subscription": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_subscription"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 137 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_inherits"
+INFO:  "pg_catalog.pg_inherits": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_inherits"
+INFO:  "pg_inherits": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_inherits"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 51 hits, 0 reads, 0 dirtied
+WAL usage: 3 records, 0 full page images, 574 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_largeobject_metadata"
+INFO:  "pg_catalog.pg_largeobject_metadata": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_largeobject_metadata"
+INFO:  "pg_largeobject_metadata": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_largeobject_metadata"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 29 hits, 0 reads, 0 dirtied
+WAL usage: 2 records, 0 full page images, 314 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_statistic_ext"
+INFO:  "pg_catalog.pg_statistic_ext": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_statistic_ext"
+INFO:  "pg_statistic_ext": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_statistic_ext"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 174 hits, 0 reads, 0 dirtied
+WAL usage: 4 records, 0 full page images, 834 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_event_trigger"
+INFO:  "pg_catalog.pg_event_trigger": found 0 removable, 2 nonremovable row versions in 1 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_event_trigger"
+INFO:  "pg_event_trigger": scanned 1 of 1 pages, containing 2 live rows and 0 dead rows; 2 rows in sample, 2 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_event_trigger"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 92 hits, 0 reads, 0 dirtied
+WAL usage: 15 records, 0 full page images, 2074 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_enum"
+INFO:  "pg_catalog.pg_enum": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_enum"
+INFO:  "pg_enum": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_enum"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 74 hits, 0 reads, 0 dirtied
+WAL usage: 4 records, 0 full page images, 834 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_db_role_setting"
+INFO:  "pg_catalog.pg_db_role_setting": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_db_role_setting"
+INFO:  "pg_db_role_setting": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_db_role_setting"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 31 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_foreign_data_wrapper"
+INFO:  "pg_catalog.pg_foreign_data_wrapper": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_foreign_data_wrapper"
+INFO:  "pg_foreign_data_wrapper": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_foreign_data_wrapper"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 60 hits, 0 reads, 0 dirtied
+WAL usage: 3 records, 0 full page images, 574 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_foreign_server"
+INFO:  "pg_catalog.pg_foreign_server": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_foreign_server"
+INFO:  "pg_foreign_server": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_foreign_server"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 63 hits, 0 reads, 0 dirtied
+WAL usage: 3 records, 0 full page images, 574 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_replication_origin"
+INFO:  "pg_catalog.pg_replication_origin": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_replication_origin"
+INFO:  "pg_replication_origin": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_replication_origin"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 37 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_seclabel"
+INFO:  "pg_catalog.pg_seclabel": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_seclabel"
+INFO:  "pg_seclabel": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_seclabel"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 47 hits, 0 reads, 0 dirtied
+WAL usage: 2 records, 0 full page images, 314 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_shseclabel"
+INFO:  "pg_catalog.pg_shseclabel": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_shseclabel"
+INFO:  "pg_shseclabel": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_shseclabel"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 23 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_parameter_acl"
+INFO:  "pg_catalog.pg_parameter_acl": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_parameter_acl"
+INFO:  "pg_parameter_acl": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_parameter_acl"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 40 hits, 0 reads, 0 dirtied
+WAL usage: 0 records, 0 full page images, 0 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_partitioned_table"
+INFO:  "pg_catalog.pg_partitioned_table": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_partitioned_table"
+INFO:  "pg_partitioned_table": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_partitioned_table"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 93 hits, 0 reads, 0 dirtied
+WAL usage: 2 records, 0 full page images, 314 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "public.audit_log"
+INFO:  "public.audit_log": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "public.audit_log"
+INFO:  "audit_log": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.public.audit_log"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 20 hits, 0 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_publication"
+INFO:  "pg_catalog.pg_publication": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_publication"
+INFO:  "pg_publication": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_publication"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 69 hits, 0 reads, 0 dirtied
+WAL usage: 3 records, 0 full page images, 574 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_publication_namespace"
+INFO:  "pg_catalog.pg_publication_namespace": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_publication_namespace"
+INFO:  "pg_publication_namespace": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_publication_namespace"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 51 hits, 0 reads, 0 dirtied
+WAL usage: 3 records, 0 full page images, 574 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_publication_rel"
+INFO:  "pg_catalog.pg_publication_rel": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_publication_rel"
+INFO:  "pg_publication_rel": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_publication_rel"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 72 hits, 0 reads, 0 dirtied
+WAL usage: 4 records, 0 full page images, 834 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_subscription_rel"
+INFO:  "pg_catalog.pg_subscription_rel": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_subscription_rel"
+INFO:  "pg_subscription_rel": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_subscription_rel"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 38 hits, 0 reads, 0 dirtied
+WAL usage: 1 records, 0 full page images, 258 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  vacuuming "pg_catalog.pg_largeobject"
+INFO:  "pg_catalog.pg_largeobject": found 0 removable, 0 nonremovable row versions in 0 pages
+DETAIL:  0 dead row versions cannot be removed yet.
+CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  analyzing "pg_catalog.pg_largeobject"
+INFO:  "pg_largeobject": scanned 0 of 0 pages, containing 0 live rows and 0 dead rows; 0 rows in sample, 0 estimated total rows
+INFO:  finished analyzing table "eshop.pg_catalog.pg_largeobject"
+avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 29 hits, 0 reads, 0 dirtied
+WAL usage: 2 records, 0 full page images, 314 bytes, 0 buffers full
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s

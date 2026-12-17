@@ -1,0 +1,19 @@
+flowchart TB
+    pg([postgres\nСуперпользователь])
+
+    subgraph Profiles["Профили (NOLOGIN)"]
+        RO[eshop_readonly\nSELECT на все таблицы]
+        APP[eshop_app\nSELECT/INSERT/UPDATE\norders + order_items]
+    end
+
+    subgraph Users["Пользователи (LOGIN)"]
+        AI([analyst_ivanova])
+        AB([app_backend])
+    end
+
+    M[eshop_manager] 
+    pg --> M
+    pg --> RO
+    pg --> APP
+    RO --> AI
+    APP --> AB

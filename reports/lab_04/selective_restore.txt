@@ -1,0 +1,16 @@
+DROP TABLE
+              List of tables
+ Schema |     Name      | Type  |  Owner   
+--------+---------------+-------+----------
+ public | audit_log     | table | postgres
+ public | customers     | table | postgres
+ public | orders        | table | postgres
+ public | price_history | table | postgres
+ public | products      | table | postgres
+(5 rows)
+
+ count 
+-------
+     4
+(1 row)
+

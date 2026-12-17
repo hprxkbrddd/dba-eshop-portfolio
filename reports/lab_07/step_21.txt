@@ -1,0 +1,7 @@
+       index_name        | indisvalid | indisready 
+-------------------------+------------+------------
+ idx_order_items_order   | t          | t
+ idx_order_items_product | t          | t
+ order_items_pkey        | t          | t
+(3 rows)
+

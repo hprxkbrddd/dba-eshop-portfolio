@@ -1,0 +1,14 @@
+CREATE INDEX
+                                                                 QUERY PLAN                                                                 
+--------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using idx_orders_status_created on orders  (cost=0.42..438.13 rows=155 width=39) (actual time=0.018..0.154 rows=147.00 loops=1)
+   Index Cond: ((status = 'pending'::text) AND (created_at >= (now() - '30 days'::interval)))
+   Index Searches: 1
+   Buffers: shared hit=151
+ Planning:
+   Buffers: shared hit=136 read=1
+ Planning Time: 0.504 ms
+ Execution Time: 0.183 ms
+(8 rows)
+
+DROP INDEX

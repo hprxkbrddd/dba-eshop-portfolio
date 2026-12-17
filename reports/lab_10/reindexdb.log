@@ -1,0 +1,60 @@
+INFO:  index "public.order_items_pkey" was reindexed
+INFO:  index "public.idx_order_items_order" was reindexed
+INFO:  index "public.idx_order_items_product" was reindexed
+INFO:  table "public.order_items" was reindexed
+DETAIL:  CPU: user: 0.64 s, system: 0.12 s, elapsed: 0.79 s.
+INFO:  index "public.orders_pkey" was reindexed
+INFO:  index "public.idx_orders_created_at" was reindexed
+INFO:  index "public.idx_orders_customer_id" was reindexed
+INFO:  index "public.idx_orders_active" was reindexed
+INFO:  index "public.idx_orders_status_created" was reindexed
+INFO:  index "public.idx_orders_total_amount" was reindexed
+INFO:  index "pg_toast.pg_toast_16961_index" was reindexed
+INFO:  table "public.orders" was reindexed
+DETAIL:  CPU: user: 0.56 s, system: 0.03 s, elapsed: 0.64 s.
+INFO:  index "public.flyway_schema_history_pk" was reindexed
+INFO:  index "public.flyway_schema_history_s_idx" was reindexed
+INFO:  index "pg_toast.pg_toast_17181_index" was reindexed
+INFO:  table "public.flyway_schema_history" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "public.price_history_pkey" was reindexed
+INFO:  table "public.price_history" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "public.categories_pkey" was reindexed
+INFO:  index "public.categories_name_key" was reindexed
+INFO:  index "pg_toast.pg_toast_17200_index" was reindexed
+INFO:  table "public.categories" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "public.audit_log_pkey" was reindexed
+INFO:  index "pg_toast.pg_toast_16931_index" was reindexed
+INFO:  table "public.audit_log" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "public.promo_codes_pkey" was reindexed
+INFO:  index "public.promo_codes_code_key" was reindexed
+INFO:  index "pg_toast.pg_toast_17218_index" was reindexed
+INFO:  table "public.promo_codes" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "pg_toast.pg_toast_13476_index" was reindexed
+INFO:  table "information_schema.sql_features" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "pg_toast.pg_toast_13481_index" was reindexed
+INFO:  table "information_schema.sql_implementation_info" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "public.customers_email_key" was reindexed
+INFO:  index "public.customers_pkey" was reindexed
+INFO:  index "public.idx_customers_region" was reindexed
+INFO:  index "public.idx_customers_email_lower" was reindexed
+INFO:  index "pg_toast.pg_toast_16939_index" was reindexed
+INFO:  table "public.customers" was reindexed
+DETAIL:  CPU: user: 0.11 s, system: 0.02 s, elapsed: 0.16 s.
+INFO:  index "public.products_pkey" was reindexed
+INFO:  index "public.idx_products_name_lower" was reindexed
+INFO:  index "pg_toast.pg_toast_16981_index" was reindexed
+INFO:  table "public.products" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "pg_toast.pg_toast_13486_index" was reindexed
+INFO:  table "information_schema.sql_parts" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.
+INFO:  index "pg_toast.pg_toast_13491_index" was reindexed
+INFO:  table "information_schema.sql_sizing" was reindexed
+DETAIL:  CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s.

@@ -1,0 +1,13 @@
+pgbench (18.7 (Debian 18.7-1.pgdg13+5))
+transaction type: /lab/select.sql
+scaling factor: 1
+query mode: simple
+number of clients: 50
+number of threads: 4
+maximum number of tries: 1
+duration: 30 s
+number of transactions actually processed: 561197
+number of failed transactions: 0 (0.000%)
+latency average = 2.659 ms
+initial connection time = 167.393 ms
+tps = 18806.901486 (without initial connection time)

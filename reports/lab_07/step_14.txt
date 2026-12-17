@@ -1,0 +1,12 @@
+                                                    QUERY PLAN                                                    
+------------------------------------------------------------------------------------------------------------------
+ Seq Scan on orders  (cost=0.00..6217.00 rows=169767 width=39) (actual time=1.666..20.061 rows=170033.00 loops=1)
+   Filter: (status = 'delivered'::text)
+   Rows Removed by Filter: 29967
+   Buffers: shared hit=3717
+ Planning:
+   Buffers: shared hit=129
+ Planning Time: 0.439 ms
+ Execution Time: 26.374 ms
+(8 rows)
+

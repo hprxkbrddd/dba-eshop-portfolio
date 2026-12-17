@@ -1,0 +1,13 @@
+ column_name 
+-------------
+(0 rows)
+
+ version | success 
+---------+---------
+ 1       | t
+ 002     | t
+ 003     | t
+         | t
+ 004     | t
+(5 rows)
+

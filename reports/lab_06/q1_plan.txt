@@ -1,0 +1,22 @@
+                                                             QUERY PLAN                                                              
+-------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate  (cost=5980.11..6180.11 rows=20000 width=34) (actual time=97.687..101.244 rows=20000.00 loops=1)
+   Group Key: c.id
+   Batches: 1  Memory Usage: 1817kB
+   Buffers: shared hit=2005
+   ->  Hash Right Join  (cost=667.00..4980.11 rows=200000 width=34) (actual time=4.887..59.079 rows=200002.00 loops=1)
+         Hash Cond: (o.customer_id = c.id)
+         Buffers: shared hit=2005
+         ->  Seq Scan on orders o  (cost=0.00..3788.00 rows=200000 width=16) (actual time=0.010..10.980 rows=200000.00 loops=1)
+               Buffers: shared hit=1788
+         ->  Hash  (cost=417.00..417.00 rows=20000 width=26) (actual time=4.754..4.755 rows=20000.00 loops=1)
+               Buckets: 32768  Batches: 1  Memory Usage: 1506kB
+               Buffers: shared hit=217
+               ->  Seq Scan on customers c  (cost=0.00..417.00 rows=20000 width=26) (actual time=0.017..1.757 rows=20000.00 loops=1)
+                     Buffers: shared hit=217
+ Planning:
+   Buffers: shared hit=151
+ Planning Time: 0.485 ms
+ Execution Time: 102.697 ms
+(18 rows)
+

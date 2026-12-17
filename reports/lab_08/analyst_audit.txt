@@ -1,0 +1,9 @@
+SET
+SET
+SET
+ count 
+-------
+  1007
+(1 row)
+
+RESET

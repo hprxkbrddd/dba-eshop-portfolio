@@ -1,0 +1,14 @@
+BEGIN
+   id   | promo_code_id 
+--------+---------------
+ 200001 |              
+(1 row)
+
+INSERT 0 1
+   id   | promo_code_id 
+--------+---------------
+ 200002 |             1
+(1 row)
+
+INSERT 0 1
+ROLLBACK

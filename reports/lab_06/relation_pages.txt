@@ -1,0 +1,8 @@
+   relname   | pages |  size   
+-------------+-------+---------
+ order_items |  5000 | 39 MB
+ orders      |  1788 | 14 MB
+ products    |    10 | 80 kB
+ customers   |   217 | 1736 kB
+(4 rows)
+

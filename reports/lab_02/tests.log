@@ -1,0 +1,44 @@
+GRANT
+ALTER DEFAULT PRIVILEGES
+CREATE ROLE
+GRANT
+GRANT
+GRANT
+GRANT
+ALTER TABLE
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+SET
+SET
+ id |     name      | region 
+----+---------------+--------
+  1 | Анна Петрова  | MSK
+  3 | Мария Козлова | MSK
+(2 rows)
+
+SET
+ id |     name      | region 
+----+---------------+--------
+  2 | Игорь Сидоров | SPB
+(1 row)
+
+ can_insert 
+------------
+ f
+(1 row)
+
+RESET
+SET
+ id |   status   
+----+------------
+  2 | pending
+  3 | processing
+(2 rows)
+
+RESET
+ customers | products | orders | order_items 
+-----------+----------+--------+-------------
+         3 |        3 |      3 |           4
+(1 row)
+

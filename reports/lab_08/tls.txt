@@ -1,0 +1,18 @@
+ ssl 
+-----
+ on
+(1 row)
+
+   type    |   database    |   user_name   |  address  |  auth_method  | error 
+-----------+---------------+---------------+-----------+---------------+-------
+ hostssl   | {eshop}       | {app_backend} | all       | scram-sha-256 | 
+ hostnossl | {eshop}       | {app_backend} | all       | reject        | 
+ local     | {all}         | {all}         |           | trust         | 
+ host      | {all}         | {all}         | 127.0.0.1 | trust         | 
+ host      | {all}         | {all}         | ::1       | trust         | 
+ local     | {replication} | {all}         |           | trust         | 
+ host      | {replication} | {all}         | 127.0.0.1 | trust         | 
+ host      | {replication} | {all}         | ::1       | trust         | 
+ host      | {all}         | {all}         | all       | scram-sha-256 | 
+(9 rows)
+

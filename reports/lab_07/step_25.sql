@@ -1,0 +1,2 @@
+EXPLAIN (ANALYZE, BUFFERS)
+SELECT * FROM customers WHERE LOWER(email) = LOWER('C42@Example.com');

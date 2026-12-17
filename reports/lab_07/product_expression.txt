@@ -1,0 +1,19 @@
+CREATE INDEX
+SET
+                                                            QUERY PLAN                                                             
+-----------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on products  (cost=4.31..12.80 rows=5 width=72) (actual time=0.027..0.028 rows=1.00 loops=1)
+   Recheck Cond: (lower(name) = 'товар 42'::text)
+   Heap Blocks: exact=1
+   Buffers: shared hit=1 read=2
+   ->  Bitmap Index Scan on idx_products_name_lower  (cost=0.00..4.31 rows=5 width=0) (actual time=0.023..0.023 rows=1.00 loops=1)
+         Index Cond: (lower(name) = 'товар 42'::text)
+         Index Searches: 1
+         Buffers: shared read=2
+ Planning:
+   Buffers: shared hit=67 read=1
+ Planning Time: 0.256 ms
+ Execution Time: 0.058 ms
+(12 rows)
+
+RESET

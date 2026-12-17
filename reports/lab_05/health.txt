@@ -1,0 +1,76 @@
+              now              |                                                      version                                                       
+-------------------------------+--------------------------------------------------------------------------------------------------------------------
+ 2026-12-17 07:46:08.681221+00 | PostgreSQL 18.7 (Debian 18.7-1.pgdg13+5) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+ connections | active | idle_in_transaction 
+-------------+--------+---------------------
+           1 |      1 |                   0
+(1 row)
+
+ max_connections 
+-----------------
+ 100
+(1 row)
+
+    relname    | seq_scan | idx_scan | n_live_tup | n_dead_tup | dead_pct |          last_vacuum          | last_autovacuum | last_autoanalyze 
+---------------+----------+----------+------------+------------+----------+-------------------------------+-----------------+------------------
+ audit_log     |        1 |        0 |          0 |          0 |          |                               |                 | 
+ customers     |        4 |        0 |          3 |          0 |      0.0 |                               |                 | 
+ order_items   |        4 |        0 |          4 |          0 |      0.0 |                               |                 | 
+ orders        |        6 |        0 |          3 |          2 |     40.0 |                               |                 | 
+ price_history |        1 |        0 |          0 |          0 |          |                               |                 | 
+ products      |       25 |        0 |          3 |          0 |      0.0 | 2026-12-17 07:46:07.155577+00 |                 | 
+(6 rows)
+
+  table_name   |     index_name      | idx_scan | index_size 
+---------------+---------------------+----------+------------
+ order_items   | order_items_pkey    |        0 | 16 kB
+ customers     | customers_email_key |        0 | 16 kB
+ customers     | customers_pkey      |        0 | 16 kB
+ orders        | orders_pkey         |        0 | 16 kB
+ products      | products_pkey       |        0 | 16 kB
+ audit_log     | audit_log_pkey      |        0 | 8192 bytes
+ price_history | price_history_pkey  |        0 | 8192 bytes
+(7 rows)
+
+ cache_hit_pct 
+---------------
+         99.96
+(1 row)
+
+                  config_file                  
+-----------------------------------------------
+ /var/lib/postgresql/18/docker/postgresql.conf
+(1 row)
+
+        data_directory         
+-------------------------------
+ /var/lib/postgresql/18/docker
+(1 row)
+
+ logging_collector 
+-------------------
+ on
+(1 row)
+
+          pg_current_logfile          
+--------------------------------------
+ log/postgresql-2026-12-17_073843.log
+(1 row)
+
+ log_min_duration_statement 
+----------------------------
+ 500ms
+(1 row)
+
+ log_lock_waits 
+----------------
+ on
+(1 row)
+
+ pg_sleep | count 
+----------+-------
+          |     3
+(1 row)
+

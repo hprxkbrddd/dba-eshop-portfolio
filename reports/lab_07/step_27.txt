@@ -1,0 +1,4 @@
+ table_name | index_name | index_size | idx_scan 
+------------+------------+------------+----------
+(0 rows)
+

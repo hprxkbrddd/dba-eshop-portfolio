@@ -1,0 +1,16 @@
+BEGIN
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Update on orders  (cost=0.00..5288.00 rows=0 width=0) (actual time=64.011..64.012 rows=0.00 loops=1)
+   Buffers: shared hit=69628 dirtied=77 written=77
+   ->  Seq Scan on orders  (cost=0.00..5288.00 rows=8457 width=38) (actual time=0.021..30.964 rows=8237.00 loops=1)
+         Filter: (created_at < (now() - '700 days'::interval))
+         Rows Removed by Filter: 191763
+         Buffers: shared hit=1788
+ Planning:
+   Buffers: shared hit=54
+ Planning Time: 0.231 ms
+ Execution Time: 64.071 ms
+(10 rows)
+
+ROLLBACK

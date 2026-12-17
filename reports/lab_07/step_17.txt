@@ -1,0 +1,12 @@
+                                                                 QUERY PLAN                                                                 
+--------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using idx_orders_status_created on orders  (cost=0.42..438.13 rows=155 width=39) (actual time=0.048..0.558 rows=147.00 loops=1)
+   Index Cond: ((status = 'pending'::text) AND (created_at >= (now() - '30 days'::interval)))
+   Index Searches: 1
+   Buffers: shared hit=147 read=4
+ Planning:
+   Buffers: shared hit=157 read=1
+ Planning Time: 0.572 ms
+ Execution Time: 0.590 ms
+(8 rows)
+
